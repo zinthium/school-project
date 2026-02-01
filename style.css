@@ -1,0 +1,277 @@
+
+
+body{
+  
+  background-image: url('../images/background_body.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  margin:0px;
+}
+@keyframes gradient-glint-name {
+  0% {
+    background-position: -100% 0;
+  }
+  100% {
+    background-position: 100% 0;
+  }
+}
+@keyframes hovering{
+  0%{
+    transform:translate(0px,5px);
+  }
+  50%{
+    transform:translate(0px,-5px);
+  }
+  100%{
+    transform:translate(0px,5px);
+  }
+}
+.banner_head{
+  background:black;
+  margin:0px;
+  p{
+    padding-left:20px;
+    padding-right:20px;
+    font-family: 'Cinzel', serif;
+    font-style: italic;
+    text-align:justify;
+    color:#e8e0d5;
+    background:#0a0a0f;
+    padding-top:40px;
+    padding-bottom:40px;
+    margin-bottom:0px;
+    margin:0px;
+    font-size: 20px;
+  }
+  img{
+    
+    background:black;
+    margin:0px;
+  }
+}
+.banner_video{
+  background:#0a0a0f;
+  padding-bottom: 40px;
+  margin:0px;
+}
+.bar_introduction{
+  padding-top:40px;
+  margin:0px;
+  text-align: center;
+  background-image: linear-gradient( to bottom,#0a0a0f,rgba(0,0,0,0));
+  p{
+    font-size: 1.2rem;
+    color: #e8e0d5;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    font-weight: 400;
+    margin-bottom: 0px;
+  }
+  h1{
+    animation: gradient-glint-name;
+    animation-duration: 10s;
+    animation-timing-function:linear;
+    animation-iteration-count:infinite;
+    font-family: 'Cinzel', serif;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    margin-bottom: 0px;
+    background: linear-gradient(135deg, #d4af37 0%, #e8e0d5 50%, #d4af37 100%);
+    background-size:200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 0 0 40px rgba(212, 175, 55, 0.3);
+    background-size: 200% auto;
+  }
+}
+.introduction{
+  font-family: 'Cinzel', serif;
+  padding-bottom:10px;
+  margin:0px;
+  background:linear-gradient(to bottom,rgba(0,0,0,0) 0%,#8b1538 50%,#8b1538 100%);
+  h1{
+    text-align:center;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    margin-bottom: 0px;
+    background: linear-gradient( 74deg, #8b1538 0%, white 50%, #8b1538 100%);
+    background-size:200% auto;
+    
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 0 0 40px rgba(212, 175, 55, 0.3);
+    background-size: 200% auto;
+  }
+  h2{
+    animation: gradient-glint-name;
+    animation-duration: 5s;
+    animation-timing-function:linear;
+    animation-iteration-count:infinite;
+    text-align: center;
+    background: linear-gradient(to bottom, #d4af37 0%, white 50%, #d4af37 100%);
+    background-size: auto 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-style:italic;
+    font-size:100%;
+    margin-bottom:0px;
+    padding:0px;
+    
+  }
+  p{
+    padding:20px;
+    font-weight:700;
+    font-style: italic;
+    text-align:justify;
+    background:linear-gradient(to bottom,#e8e0d5 0%,#d4af37 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size:150%;
+    margin:0px;
+    
+  }
+  
+}
+.bar_characters{
+  margin:0;
+  padding-top:20px;
+  padding-bottom:40px;
+  background-image:linear-gradient(to bottom,#8b1538 0%,transparent 50%, white 100%);
+  background-size:cover;
+  background-repeat:no-repeat;
+  font-family: 'Cinzel', serif;
+  h1{
+    text-align:center;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    margin-bottom: 0px;
+    background: linear-gradient(34deg,#9a8f82 0%, white 50%,#9a8f82 100%) ;
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 0 0 40px rgba(212, 175, 55, 0.3);
+    background-size: 200% auto;
+  }
+  p{
+    
+    padding:20px;
+    padding-bottom:20px;
+    text-align:justify;
+    color:#d4af37;
+    font-size:180%;
+    background:linear-gradient(to bottom,white 0%,#d4af37 30%,black 70%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    b{
+      animation: gradient-glint-name;
+      animation-duration: 2s;
+      animation-timing-function:linear;
+      animation-iteration-count:infinite;
+      background: linear-gradient(34deg,#d4af37 0%, white 50%,#d4af37 100%) ;
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  }
+}
+
+      
+
+.display_characters{
+  background:white;
+  padding-top:20px;
+  background-image: url('../images/banner4.webp');
+  background-size:cover;
+  .display_name{
+    background: linear-gradient( to right,transparent 0%, black 100%);
+    transform: translateY(0%);
+    h1{
+      animation: gradient-glint-name;
+      animation-duration: 2s;
+      animation-timing-function:linear;
+      animation-iteration-count:infinite;
+      text-align:right;
+      font-family: 'Cinzel', serif;
+      font-size: clamp(3rem, 8vw, 7.5rem);
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      margin-bottom: 0px;
+      background: linear-gradient(135deg, #d4af37 0%, #e8e0d5 50%, #d4af37 100%);
+      background-size:200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      text-shadow: 0 0 40px rgba(212, 175, 55, 0.3);
+      background-size: 200% auto;
+      }
+   }
+  .img_desc_cont{
+    display:flex;
+    overflow-x:auto;
+    .img_desc_rt{
+      min-width: 100%;
+    }
+    
+  }
+  .display_quote{
+    color:#8b1538;
+    background-image:linear-gradient(to right, transparent 25%,white 64%,#d4af37 100%);
+    font-family: 'Cinzel', serif;
+    transform: translateY(0%);
+    text-align:right;
+    font-style: italic;
+    padding-right:10px;
+    font-size:18px;
+  }
+  .display_description{
+    font-family: 'Cinzel', serif;
+    transform:translateY(0%);
+    padding-left:0px;
+    text-alignment:center;
+    font-size: 24px;
+    background:linear-gradient(to right,transparent 0%, white 30%);
+    p{
+      text-align:center;
+      letter-spacing: 0.15em;
+      margin-bottom: 0px;
+      background: linear-gradient(to right,black 0%,#8b1538 100%) ;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      text-shadow: 0 0 40px rgba(212, 175, 55, 0.3);
+    }
+  }
+  img{
+    animation: hovering;
+    animation-duration: 5s;
+    animation-timing-function:linear;
+    animation-iteration-count:infinite;
+  }
+}
+.character-selector{
+  position: absolute;
+  display:flex;
+  max-height:100%;
+  overflow-x: auto;
+  background:black;
+  padding-bottom: 80x;
+  .character-button{
+    
+    border:0px;
+    min-width:50%;
+    height:auto;
+    line-height:110px;
+    button{
+      background:black;
+    }
+  }
+}

@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+
+<html>
+<style>
+
+
+body{
+  background-image: url('background_body.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  margin:0px;
+}
+@keyframes gradient-glint-name {
+  0% {
+    background-position: -100% 0;
+  }
+  100% {
+    background-position: 100% 0;
+  }
+}
+@keyframes hovering{
+  0%{
+    transform:translate(0px,5px);
+  }
+  50%{
+    transform:translate(0px,-5px);
+  }
+  100%{
+    transform:translate(0px,5px);
+  }
+}
+.banner_head{
+  background:black;
+  margin:0px;
+  p{
+    padding-left:20px;
+    padding-right:20px;
+    font-family: 'Cinzel', serif;
+    font-style: italic;
+    text-align:justify;
+    color:#e8e0d5;
+    background:#0a0a0f;
+    padding-top:40px;
+    padding-bottom:40px;
+    margin-bottom:0px;
+    margin:0px;
+    font-size: 20px;
+  }
+  img{
+    
+    background:black;
+    margin:0px;
+  }
+}
+.banner_video{
+  background:#0a0a0f;
+  padding-bottom: 40px;
+  margin:0px;
+}
+.bar_introduction{
+  padding-top:40px;
+  margin:0px;
+  text-align: center;
+  background-image: linear-gradient( to bottom,#0a0a0f,rgba(0,0,0,0));
+  p{
+    font-size: 1.2rem;
+    color: #e8e0d5;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    font-weight: 400;
+    margin-bottom: 0px;
+  }
+  h1{
+    animation: gradient-glint-name;
+    animation-duration: 10s;
+    animation-timing-function:linear;
+    animation-iteration-count:infinite;
+    font-family: 'Cinzel', serif;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    margin-bottom: 0px;
+    background: linear-gradient(135deg, #d4af37 0%, #e8e0d5 50%, #d4af37 100%);
+    background-size:200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 0 0 40px rgba(212, 175, 55, 0.3);
+    background-size: 200% auto;
+  }
+}
+.introduction{
+  font-family: 'Cinzel', serif;
+  padding-bottom:10px;
+  margin:0px;
+  background:linear-gradient(to bottom,rgba(0,0,0,0) 0%,#8b1538 50%,#8b1538 100%);
+  h1{
+    text-align:center;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    margin-bottom: 0px;
+    background: linear-gradient( 74deg, #8b1538 0%, white 50%, #8b1538 100%);
+    background-size:200% auto;
+    
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 0 0 40px rgba(212, 175, 55, 0.3);
+    background-size: 200% auto;
+  }
+  h2{
+    animation: gradient-glint-name;
+    animation-duration: 5s;
+    animation-timing-function:linear;
+    animation-iteration-count:infinite;
+    text-align: center;
+    background: linear-gradient(to bottom, #d4af37 0%, white 50%, #d4af37 100%);
+    background-size: auto 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-style:italic;
+    font-size:100%;
+    margin-bottom:0px;
+    padding:0px;
+    
+  }
+  p{
+    padding:20px;
+    font-weight:700;
+    font-style: italic;
+    text-align:justify;
+    background:linear-gradient(to bottom,#e8e0d5 0%,#d4af37 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size:150%;
+    margin:0px;
+    
+  }
+  
+}
+.bar_characters{
+  margin:0;
+  padding-top:20px;
+  padding-bottom:40px;
+  background-image:linear-gradient(to bottom,#8b1538 0%,transparent 50%, white 100%);
+  background-size:cover;
+  background-repeat:no-repeat;
+  font-family: 'Cinzel', serif;
+  h1{
+    text-align:center;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    margin-bottom: 0px;
+    background: linear-gradient(34deg,#9a8f82 0%, white 50%,#9a8f82 100%) ;
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 0 0 40px rgba(212, 175, 55, 0.3);
+    background-size: 200% auto;
+  }
+  p{
+    
+    padding:20px;
+    padding-bottom:20px;
+    text-align:justify;
+    color:#d4af37;
+    font-size:180%;
+    background:linear-gradient(to bottom,white 0%,#d4af37 30%,black 70%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    b{
+      animation: gradient-glint-name;
+      animation-duration: 2s;
+      animation-timing-function:linear;
+      animation-iteration-count:infinite;
+      background: linear-gradient(34deg,#d4af37 0%, white 50%,#d4af37 100%) ;
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  }
+}
+.display_characters{
+  background:white;
+  padding-top:20px;
+  background-image: url('banner4.webp');
+  background-size:cover;
+  .display_name{
+    background: linear-gradient( to right,transparent 0%, black 100%);
+    transform: translateY(0%);
+    h1{
+      animation: gradient-glint-name;
+      animation-duration: 2s;
+      animation-timing-function:linear;
+      animation-iteration-count:infinite;
+      text-align:right;
+      font-family: 'Cinzel', serif;
+      font-size: clamp(3rem, 8vw, 7.5rem);
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      margin-bottom: 0px;
+      background: linear-gradient(135deg, #d4af37 0%, #e8e0d5 50%, #d4af37 100%);
+      background-size:200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      text-shadow: 0 0 40px rgba(212, 175, 55, 0.3);
+      background-size: 200% auto;
+      }
+   }
+  .img_desc_cont{
+    display:flex;
+    overflow-x:auto;
+    .img_desc_rt{
+      min-width: 100%;
+    }
+    
+  }
+  .display_quote{
+    color:#8b1538;
+    background-image:linear-gradient(to right, transparent 25%,white 64%,#d4af37 100%);
+    font-family: 'Cinzel', serif;
+    transform: translateY(0%);
+    text-align:right;
+    font-style: italic;
+    padding-right:10px;
+    font-size:18px;
+  }
+  .display_description{
+    font-family: 'Cinzel', serif;
+    transform:translateY(0%);
+    padding-left:0px;
+    text-alignment:center;
+    font-size: 24px;
+    background:linear-gradient(to right,transparent 0%, white 30%);
+    p{
+      text-align:center;
+      letter-spacing: 0.15em;
+      margin-bottom: 0px;
+      background: linear-gradient(to right,black 0%,#8b1538 100%) ;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      text-shadow: 0 0 40px rgba(212, 175, 55, 0.3);
+    }
+  }
+  img{
+    animation: hovering;
+    animation-duration: 5s;
+    animation-timing-function:linear;
+    animation-iteration-count:infinite;
+  }
+}
+.character-selector{
+  position: absolute;
+  display:flex;
+  max-height:100%;
+  overflow-x: auto;
+  background:black;
+  padding-bottom: 80x;
+  .character-button{
+    
+    border:0px;
+    min-width:50%;
+    height:auto;
+    line-height:110px;
+    button{
+      background:black;
+    }
+  }
+}
+
+</style>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap"/>
+  <title>BANDOLA, JOHN ANDREI A.</title>
+</head>
+<body>
+  <div class = banner_head>
+    <img src= "background_head.png" width= 100% height =100%>
+    <p>The story follows Zhou Mingrui, a man from modern-day Earth who wakes up in the body of Klein Moretti, a young graduate in the Loen Kingdom. He quickly realizes he has "transmigrated" into a world filled with steam machinery, ancient cults, and terrifying supernatural entities.</p>
+    <img src= "banner3.jpeg" width=100% height =100%>
+    <p>To find a way back home, Klein begins unraveling the secrets of the 22 Pathways of Divine Power. He adopts the persona of "The Fool," hosting a mysterious gathering called the Tarot Club, where he guides other "Beyonders" while ascending a ladder of cosmic horror and conspiracy.</p>
+  </div>
+  <div class =banner_video>
+    <video width=100% height= auto autoplay controls muted>
+      <source src="Trailer_1.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class=bar_introduction>
+    <p>The Archive of</p>
+    <h1>LORD OF THE MYSTERIES</h1>
+  </div>
+  <div class=introduction>
+    <h1>INTRODUCTION</h1>
+    <p>Born from the mind of the prolific author Ai Qianshui de Wuzei (widely known as "The Cuttlefish That Loves Diving"), Lord of the Mysteries is the pinnacle of his career-long obsession with logical world-building. Before creating the world of Klein Moretti, Cuttlefish established himself as a "chameleon" of genres on the Qidian platform. He gained massive acclaim for Throne of Magical Arcana, which pioneered a "scientific magic" system where mages study real-world principles like quantum mechanics to gain power. He followed this with the martial arts romance Martial Arts Master and the expansive cultivation epic The Sage Who Transcended Samsara. His signature style involves building "hard" magic systems with strict rules and consequences—a trait that defines the "Sequence" system in Lord of the Mysteries, where power is directly tied to the risk of losing one's sanity.</p>
+    <h2> 'The Immortal Lord of Heaven and Earth for Blessings.'</h2>
+    <h2>'The Sky Lord of Heaven and Earth for Blessings.'</h2>
+    <h2>'The Exalted Thearch of Heaven and Earth for Blessings.'</h2>
+    <h2>'The Celestial Worthy of Heaven and Earth for Blessings.'</h2>
+  </div>
+  <div class=bar_characters>
+    <video width=100% height=auto autoplay controls muted>
+      <source src="Trailer_2.mp4" type="video/mp4">
+    </video>
+    <h1>CHARACTERS</h1>
+    <p>The <b>Tarot Club</b> is a secretive assembly of individuals from various social classes who meet within a mysterious divine realm under the leadership of Klein Moretti, acting as his <b>"The Fool"</b> persona. By exchanging high-level intelligence and mystical resources, the members unwittingly help each other advance through the dangerous supernatural sequences while navigating the world's hidden eldritch conspiracies.</p>
+  </div>
+  
+  <div class=display_characters>
+    <div class =display_name>
+      <h1 id="label_name">Klein Moretti</h1>
+    </div>
+    <div class=display_quote>
+          <p id="label_quote">You can address me as…The Fool.</p>
+        </div>
+    <div class=img_desc_cont>
+      <img src="tp_fool.webp" width=75% height=auto id="display_tp">
+      <div class=img_desc_rt>
+        <div class=display_description>
+          <p id="label_description">Klein Moretti is the main protagonist of Lord of Mysteries, and a character of Circle of Inevitability. He is also the mysterious leader of the Tarot Club known as The Fool and a Transmigrator who comes from the modern era. He is the "Blessed" of the Evernight Goddess</p>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+  <div class=character-selector>
+    <div class=character-button>
+      <button type="button" id="button_fool" onclick="change_display_fool()">
+        <img src="button_fool.jpg" width=100% height=auto>
+      </button>
+    </div>
+    <div class=character-button>
+      <button type="button" id="button_justice" onclick="change_display_justice()">
+        <img src="button_justice.jpg" width=100% height=auto>
+      </button>
+    </div>
+    <div class=character-button>
+      <button type="button" id="button_hangedman" onclick="change_display_hangedman()">
+        <img src="button_hangedman.jpg" width=100% height=auto>
+      </button>
+    </div>
+    <div class=character-button>
+      <button type="button" id="button_sun" onclick="change_display_sun()">
+        <img src="button_sun.webp" width=100% height=auto>
+      </button>
+    </div>
+    <div class=character-button>
+      <button type="button" id="button_magician" onclick="change_display_magician()">
+        <img src="button_magician.jpg" width=100% height=auto>
+      </button>
+    </div>
+    <div class=character-button>
+      <button type="button" id="button_moon" onclick="change_display_moon()">
+        <img src="button_moon.jpg" width=100% height=auto>
+      </button>
+    </div>
+    <div class=character-button>
+      <button type="button" id="button_world" onclick="change_display_world()">
+        <img src="button_world.jpeg" width=100% height=auto>
+      </button>
+    </div>
+  </div>
+<script>
+  function updateCharacterDetails(name, quote, description) {
+    document.getElementById('label_name').innerText = name;
+    document.getElementById('label_quote').innerText = quote;
+    document.getElementById('label_description').innerText = description;
+  }
+
+  function change_display_fool() {
+    const tp = document.getElementById('display_tp');
+    tp.src = "tp_fool.webp";
+    tp.style.width = "75%";
+    updateCharacterDetails(
+      "Klein Moretti", 
+      "You can address me as…The Fool.", 
+      "The main protagonist and mysterious leader of the Tarot Club. A transmigrator from the modern era who seeks to uncover the secrets of the world while ascending the sequence pathways."
+    );
+  }
+
+  function change_display_justice() {
+    const tp = document.getElementById('display_tp');
+    tp.src = "tp_justice.webp";
+    tp.style.width = "95%";
+    updateCharacterDetails(
+      "Audrey Hall", 
+      "Forward, Miss Justice!", 
+      "A noblewoman from the Loen Kingdom and 'Miss Justice' of the Tarot Club. She belongs to the Spectator pathway and possesses a keen sense of observation and psychology."
+    );
+  }
+
+  function change_display_hangedman() {
+    const tp = document.getElementById('display_tp');
+    tp.src = "tp_hangedman.webp";
+    tp.style.width = "75%";
+    updateCharacterDetails(
+      "Alger Wilson", 
+      "The sea is my domain.", 
+      "A veteran sailor and the 'Hanged Man' of the Tarot Club. He is experienced in the mystical world and provides the club with valuable maritime intelligence and combat prowess."
+    );
+  }
+
+  function change_display_sun() {
+    const tp = document.getElementById('display_tp');
+    tp.src = "tp_sun.webp";
+    tp.style.width = "95%";
+    updateCharacterDetails(
+      "Derrick Berg", 
+      "I wish to see the sun.", 
+      "A youth from the City of Silver, living in a land of eternal darkness. As 'The Sun', he seeks to bring light back to his people through the guidance of Mr. Fool."
+    );
+  }
+
+  function change_display_moon() {
+    const tp = document.getElementById('display_tp');
+    tp.src = "tp_moon.webp";
+    tp.style.width = "65%";
+    updateCharacterDetails(
+      "Emlyn White", 
+      "Sanguines are superior beings.", 
+      "A Sanguine (vampire) who loves dolls and is the 'Moon' of the Tarot Club. Despite his pride, he is a skilled apothecary and eventually finds his place in the group."
+    );
+  }
+  function change_display_magician() {
+    const tp = document.getElementById('display_tp');
+    tp.src = "tp_magician.webp";
+    tp.style.width = "65%";
+    updateCharacterDetails(
+      "Fors Wall", 
+      "Writing is much harder than magic.", 
+      "A best-selling author and the 'Magician' of the Tarot Club. She joined to escape the dangers of her pathway and discover the truth behind the mystical legends."
+    );
+  }
+
+  function change_display_world() {
+    const tp = document.getElementById('display_tp');
+    tp.src = "tp_world.webp";
+    tp.style.width = "65%";
+    updateCharacterDetails(
+      "The World", 
+      "...", 
+      "The mysterious and cold persona created by Klein to handle the Tarot Club's more dangerous tasks and to prevent others from guessing The Fool's true identity."
+    );
+  }
+</script>
+</body>
+</html>
+
